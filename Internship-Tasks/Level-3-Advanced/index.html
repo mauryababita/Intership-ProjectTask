@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level 3 - Advanced Tasks | Cognifyz</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Cognifyz Advanced Tasks</h1>
+    </header>
+
+    <main>
+        <!-- Task 6: Form Styling and Validation -->
+        <section id="form-section">
+            <h2>Task 6: Contact Form</h2>
+            <form id="advancedForm">
+                <div class="form-group">
+                    <label>Name:</label>
+                    <input type="text" id="name" required>
+                    <small class="error" id="nameError"></small>
+                </div>
+                <div class="form-group">
+                    <label>Email:</label>
+                    <input type="email" id="email" required>
+                    <small class="error" id="emailError"></small>
+                </div>
+                <button type="submit">Submit</button>
+            </form>
+            <p id="successMsg" style="color: green; display: none;">Form submitted successfully!</p>
+        </section>
+
+        <!-- Task 5: API Integration -->
+        <section id="api-section">
+            <h2>Task 5: Live API Data</h2>
+            <button id="fetchBtn">Fetch Data from API</button>
+            <div id="dataContainer"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

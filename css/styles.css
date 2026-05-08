@@ -1,0 +1,188 @@
+/* Ultra Modern CSS for Cognifyz Technologies */
+
+:root {
+  --primary-gradient: linear-gradient(135deg, #0d6efd 0%, #6f42c1 100%);
+  --glass-bg: rgba(255, 255, 255, 0.8);
+  --dark-glass-bg: rgba(15, 23, 42, 0.9);
+  --transition-smooth: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  --primary-color: #0d6efd;
+  --dark-bg: #0f172a;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #333;
+  overflow-x: hidden;
+  transition: var(--transition-smooth);
+}
+
+.text-gradient {
+  background: var(--primary-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+/* Glassmorphism Navbar */
+.navbar {
+  padding: 1.2rem 0;
+  background: var(--glass-bg);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  transition: var(--transition-smooth);
+}
+
+.navbar.scrolled {
+  padding: 0.8rem 0;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* Hero Section */
+.hero-section {
+  padding: 180px 0 120px;
+  background: radial-gradient(circle at top right, rgba(13, 110, 253, 0.05), transparent),
+              radial-gradient(circle at bottom left, rgba(111, 66, 193, 0.05), transparent);
+}
+
+.hero-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 4rem;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+/* Gradient Buttons */
+.btn-primary {
+  background: var(--primary-gradient);
+  border: none;
+  color: white;
+  padding: 14px 35px;
+  font-weight: 600;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.btn-primary::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: linear-gradient(135deg, #6f42c1 0%, #0d6efd 100%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  z-index: -1;
+}
+
+/* 3D Card Styling */
+.service-card, .api-card {
+  transition: var(--transition-smooth);
+  border-radius: 1.5rem;
+  background: white;
+  border: 1px solid rgba(0,0,0,0.05);
+  position: relative;
+  transform-style: preserve-3d;
+  perspective: 1000px;
+}
+
+.service-card:hover, .api-card:hover {
+  transform: translateY(-15px) rotateX(5deg) rotateY(5deg);
+  box-shadow: 0 25px 50px rgba(13, 110, 253, 0.15);
+  border-color: rgba(13, 110, 253, 0.2);
+}
+
+.service-card .icon-box, .api-card .badge {
+  transform: translateZ(30px); /* Content pops out */
+}
+
+body.dark-mode .service-card, body.dark-mode .api-card {
+  background: #1e293b;
+  border-color: rgba(255,255,255,0.05);
+}
+
+body.dark-mode .service-card:hover, body.dark-mode .api-card:hover {
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+  border-color: rgba(111, 66, 193, 0.3);
+}
+
+/* API Cards Customization */
+.api-card {
+  height: 100%;
+}
+
+.btn-primary:hover::before {
+  opacity: 1;
+}
+
+.btn-primary:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(13, 110, 253, 0.3);
+}
+
+.btn-outline-primary {
+  border: 2px solid #0d6efd;
+  color: #0d6efd;
+  padding: 12px 35px;
+  font-weight: 600;
+}
+
+.btn-outline-primary:hover {
+  background: var(--primary-gradient);
+  border-color: transparent;
+  color: white;
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(13, 110, 253, 0.2);
+}
+
+/* Theme Toggle */
+.btn-theme {
+  width: 45px;
+  height: 45px;
+  border-radius: 14px;
+  background: white;
+  border: 1px solid rgba(0,0,0,0.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  display: flex; align-items: center; justify-content: center;
+  transition: var(--transition-smooth);
+}
+
+.btn-theme:hover {
+  transform: scale(1.1) rotate(15deg);
+  background: #f8f9fa;
+}
+
+/* Dark Mode */
+body.dark-mode {
+  background-color: var(--dark-bg);
+  color: #f1f5f9;
+}
+
+body.dark-mode .navbar {
+  background: var(--dark-glass-bg);
+  border-bottom-color: rgba(255, 255, 255, 0.05);
+}
+
+body.dark-mode .btn-theme {
+  background: #1e293b;
+  color: #ffc107;
+  border-color: rgba(255,255,255,0.1);
+}
+
+/* Preloader */
+#preloader {
+  position: fixed;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: #fff;
+  z-index: 10000;
+  display: flex; justify-content: center; align-items: center;
+}
+
+#preloader.fade-out { opacity: 0; visibility: hidden; transition: 0.5s; }
+
+/* Section Padding */
+.section-padding { padding: 120px 0; }
+
+@media (max-width: 991px) {
+  .hero-title { font-size: 3rem; }
+}

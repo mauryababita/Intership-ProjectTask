@@ -1,0 +1,14 @@
+body { font-family: sans-serif; padding: 20px; line-height: 1.6; }
+header { text-align: center; margin-bottom: 40px; }
+section { margin-bottom: 50px; border: 1px solid #ddd; padding: 20px; border-radius: 8px; }
+
+.form-group { margin-bottom: 15px; }
+label { display: block; margin-bottom: 5px; }
+input { width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px; }
+.error { color: red; font-size: 0.8rem; }
+
+button { padding: 10px 20px; background: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; }
+button:hover { background: #0056b3; }
+
+#dataContainer { margin-top: 20px; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+.post-card { border: 1px solid #eee; padding: 10px; background: #f9f9f9; }

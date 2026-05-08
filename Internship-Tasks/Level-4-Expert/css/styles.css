@@ -1,0 +1,243 @@
+/* Compiled CSS for Cognifyz Technologies */
+
+:root {
+  --primary-color: #0d6efd;
+  --secondary-color: #6c757d;
+  --dark-bg: #0f172a;
+  --dark-card: #1e293b;
+  --light-bg: #f8f9fa;
+  --transition-smooth: all 0.3s ease-in-out;
+  --border-radius-lg: 1.25rem;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #333;
+  overflow-x: hidden;
+  transition: all 0.3s ease-in-out;
+}
+
+body.dark-mode {
+  background-color: var(--dark-bg);
+  color: #f1f5f9;
+}
+
+body.dark-mode .navbar {
+  background-color: rgba(15, 23, 42, 0.95) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+body.dark-mode .navbar .navbar-brand, 
+body.dark-mode .navbar .nav-link {
+  color: #f1f5f9 !important;
+}
+
+body.dark-mode .bg-light {
+  background-color: var(--dark-card) !important;
+}
+
+body.dark-mode .service-card, 
+body.dark-mode .contact-wrapper, 
+body.dark-mode .api-card {
+  background-color: #2e3b4e !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+body.dark-mode .service-card h3, 
+body.dark-mode .service-card h4, 
+body.dark-mode .contact-wrapper h3, 
+body.dark-mode .api-card h5 {
+  color: #f1f5f9 !important;
+}
+
+body.dark-mode .text-muted {
+  color: #94a3b8 !important;
+}
+
+body.dark-mode .form-control {
+  background-color: var(--dark-bg);
+  border-color: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+body.dark-mode .form-control:focus {
+  background-color: var(--dark-bg);
+  color: white;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Outfit', sans-serif;
+}
+
+/* Preloader */
+#preloader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  transition: all 0.3s ease-in-out;
+}
+
+#preloader.fade-out {
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* Navbar */
+.navbar {
+  padding: 1rem 0;
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease-in-out;
+}
+
+.navbar.scrolled {
+    padding: 0.5rem 0;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.navbar .nav-link {
+  font-weight: 500;
+  margin: 0 10px;
+  color: #333;
+}
+
+.navbar .nav-link.active {
+  color: var(--primary-color) !important;
+}
+
+/* Hero Section */
+.hero-section {
+  padding: 160px 0 100px;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, rgba(13, 110, 253, 0.05) 0%, white 100%);
+}
+
+.hero-section .shape {
+  position: absolute;
+  z-index: -1;
+  filter: blur(80px);
+  border-radius: 50%;
+}
+
+.hero-section .shape-1 {
+  width: 400px;
+  height: 400px;
+  background: rgba(13, 110, 253, 0.15);
+  top: -100px;
+  right: -100px;
+}
+
+.hero-section .shape-2 {
+  width: 300px;
+  height: 300px;
+  background: rgba(111, 66, 193, 0.1);
+  bottom: -50px;
+  left: -50px;
+}
+
+/* Service Cards */
+.service-card {
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175) !important;
+  border-color: var(--primary-color) !important;
+}
+
+.service-card:hover .icon-box i {
+  transform: scale(1.2) rotate(10deg);
+}
+
+.service-card .icon-box i {
+  transition: all 0.3s ease-in-out;
+  display: inline-block;
+}
+
+/* API Cards */
+.api-card {
+  border: none;
+  background-color: white;
+  transition: all 0.3s ease-in-out;
+  height: 100%;
+}
+
+.api-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175);
+}
+
+.api-card .card-body {
+  padding: 1.5rem;
+}
+
+/* Section Padding */
+.section-padding {
+  padding: 100px 0;
+}
+
+/* Scroll to Top */
+#scrollToTop {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  transition: all 0.3s ease-in-out;
+}
+
+#scrollToTop:hover {
+  transform: scale(1.1);
+}
+
+/* Responsive Media Queries */
+@media (max-width: 991.98px) {
+  .hero-section {
+    padding: 120px 0 60px;
+    text-align: center;
+  }
+  
+  .hero-section h1 {
+    font-size: 2.5rem !important;
+  }
+  
+  .contact-wrapper .bg-primary {
+    padding: 30px !important;
+  }
+  
+  .contact-wrapper .p-5 {
+    padding: 30px !important;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .section-padding {
+    padding: 60px 0;
+  }
+  
+  .navbar-collapse {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 15px;
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175);
+  }
+
+  body.dark-mode .navbar-collapse {
+    background: var(--dark-card);
+  }
+}
